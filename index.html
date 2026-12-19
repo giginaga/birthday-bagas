@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
 <style>
+
+/* GENERAL */
 
 * {
   margin: 0;
@@ -64,7 +67,7 @@ h2 {
   margin-bottom: 25px;
 }
 
-h2 i, h1 i {
+h1 i, h2 i {
   color: #a18c75;
 }
 
@@ -94,11 +97,13 @@ h2 i, h1 i {
   color: white;
 }
 
+
 /* HOME */
 
 #home {
   background: #f3eee5;
 }
+
 
 /* NOTE */
 
@@ -118,7 +123,8 @@ h2 i, h1 i {
   margin-bottom: 20px;
 }
 
-/* PHOTO GALLERY */
+
+/* GALLERY */
 
 #gallery {
   background: #f3eee5;
@@ -145,6 +151,7 @@ h2 i, h1 i {
   transform: scale(1.02);
 }
 
+
 /* ABOUT YOU */
 
 #about {
@@ -158,11 +165,240 @@ h2 i, h1 i {
   color: #74695d;
 }
 
+
 /* ENDING */
 
 #ending {
   background: #f3eee5;
 }
+
+
+/* JUST FOR FUN */
+
+#just-for-fun {
+  background: #f3eee5;
+  position: relative;
+  overflow: hidden;
+}
+
+.jf-container {
+  width: 100%;
+  max-width: 850px;
+}
+
+.jf-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 7vw, 76px);
+  margin-bottom: 12px;
+}
+
+.jf-title i {
+  color: #a18c75;
+}
+
+.jf-subtitle {
+  color: #8b7766;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+
+/* NOTIFICATION */
+
+.jf-notification {
+  background: #fff9f2;
+  border: 1px solid #cbb39f;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 10px 25px #78624c18;
+  margin: 0 auto 35px;
+  max-width: 650px;
+}
+
+.jf-notification small {
+  color: #9b806b;
+  letter-spacing: 1px;
+}
+
+.jf-notification h3 {
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.jf-notification p {
+  font-size: 13px;
+  color: #817264;
+}
+
+
+/* OPEN BUTTON */
+
+.jf-open {
+  background: #b9947c;
+  color: white;
+  border: none;
+  padding: 17px 48px;
+  border-radius: 50px;
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.jf-open:hover {
+  background: #92715c;
+  transform: translateY(-3px);
+}
+
+
+/* GAME */
+
+.jf-game {
+  margin-top: 65px;
+  border: 1px solid #cbb39f;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #f8eee3;
+}
+
+.jf-game-header {
+  padding: 17px 22px;
+  background: #eddfd0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.jf-game-body {
+  padding: 35px 15px;
+}
+
+.jf-cat {
+  font-size: 75px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.jf-cat:hover {
+  transform: scale(1.15) rotate(-5deg);
+}
+
+.jf-message {
+  color: #8b7766;
+  font-size: 13px;
+  min-height: 30px;
+  margin-top: 15px;
+}
+
+
+/* SECRET MESSAGE */
+
+.jf-secret {
+  margin: 55px auto 0;
+  max-width: 480px;
+  background: #fff8f0;
+  border: 1px solid #cbb39f;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 25px #78624c18;
+}
+
+.jf-secret h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.jf-secret p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #827366;
+}
+
+.jf-secret button {
+  margin-top: 20px;
+  background: #ead5c3;
+  border: 1px solid #c5a48c;
+  padding: 10px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  color: #604e40;
+  font-family: inherit;
+}
+
+
+/* POPUP */
+
+.jf-popup {
+  position: fixed;
+  inset: 0;
+  background: #392b2466;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 999;
+}
+
+.jf-popup.show {
+  display: flex;
+}
+
+.jf-popup-content {
+  background: #fff8f0;
+  border: 1px solid #c5a48c;
+  border-radius: 20px;
+  padding: 35px 25px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  animation: jfAppear .35s ease;
+}
+
+.jf-popup-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin: 20px 0;
+}
+
+.jf-popup-content p {
+  color: #817264;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.jf-popup-content button {
+  margin-top: 25px;
+  padding: 11px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #b9947c;
+  color: white;
+  cursor: pointer;
+}
+
+
+/* ANIMATION */
+
+@keyframes jfAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* FOOTER */
 
 footer {
   font-size: 10px;
@@ -170,6 +406,9 @@ footer {
   color: #a18c75;
   margin-top: 70px;
 }
+
+
+/* MOBILE */
 
 @media (max-width: 600px) {
 
@@ -189,19 +428,33 @@ footer {
     font-size: 13px;
   }
 
+  .jf-notification {
+    padding: 20px;
+  }
+
+  .jf-game-body {
+    padding: 25px 10px;
+  }
+
+  .jf-secret {
+    padding: 20px;
+  }
+
 }
 
 </style>
 </head>
 
+
 <body>
 
-<!-- HOME -->
+
+<!-- PAGE 01: HOME -->
 
 <section id="home">
 
   <p class="eyebrow">
-    December 20 — A day for you
+    December 20 — I love you jelek
   </p>
 
   <h1>
@@ -221,7 +474,8 @@ footer {
 </section>
 
 
-<!-- NOTE -->
+
+<!-- PAGE 02: A LITTLE NOTE -->
 
 <section id="note">
 
@@ -240,23 +494,23 @@ footer {
     </p>
 
     <p>
-      I hope this new chapter brings you
-      closer to everything you've been
-      working for. hope you get to
-      experience more things, surrounded
-      by all the good things, and find happiness
-      in even the smallest moments.
+     i hope you get to experience more things,
+      meet more people, and make memories
+      you'll keep talking about. 
+      and hopefully, i'll get to be there 
+      for a lot of them.
     </p>
 
     <p>
-      Thank you for being you, for all
-      the little things you do, and for
-      making ordinary days feel a little
-      more special.
+      thank you for putting up with me,
+for all the random conversations,
+the silly jokes, and everything
+in between. life is definitely
+less boring with you around.
     </p>
 
     <p>
-      I'm always rooting for you.
+      i'm always rooting for you.
     </p>
 
   </div>
@@ -268,7 +522,8 @@ footer {
 </section>
 
 
-<!-- GALLERY -->
+
+<!-- PAGE 03: OUR CAMERA'S POV -->
 
 <section id="gallery">
 
@@ -304,7 +559,8 @@ footer {
 </section>
 
 
-<!-- ABOUT YOU -->
+
+<!-- PAGE 04: ABOUT YOU -->
 
 <section id="about">
 
@@ -317,23 +573,26 @@ footer {
   </h2>
 
   <p class="about-text">
+
     Theres something about the way you
     notice little things, the way you
     care, and the way you keep going
-    even when things arent always easy.
+    even when things aren't always easy.
 
     <br><br>
 
-    I hope you never forget how much
-    potential you have. Keep growing,
-    keep learning, and keep becoming
-    someone you're proud of.
+    i hope you get to try everything
+you've been wanting to do,
+go places you've never been,
+and have so many good things
+to look forward to.
 
     <br><br>
 
-    And please, don't ever lose the
+    And please, dont ever lose the
     little things that make you,
     you.
+
   </p>
 
   <a href="#ending" class="btn">
@@ -343,7 +602,8 @@ footer {
 </section>
 
 
-<!-- ENDING -->
+
+<!-- PAGE 05: ONE LAST THING -->
 
 <section id="ending">
 
@@ -356,15 +616,22 @@ footer {
   </h2>
 
   <p class="description">
-    To more birthdays, more laughter,
-    more silly moments, and more
-    memories waiting to happen.
+
+    Here's to more random plans,
+inside jokes, bad jokes,
+and all the little things
+we'll probably laugh about later.
 
     <br><br>
 
-    I'm glad I get to know you,
+    im glad I get to know you,
     Bagas. Happy birthday once again.
+
   </p>
+
+  <a href="#just-for-fun" class="btn">
+    Wait, one more thing
+  </a>
 
   <footer>
     MADE WITH LOVE — GIGI
@@ -372,6 +639,244 @@ footer {
 
 </section>
 
+
+
+<!-- PAGE 06: JUST FOR FUN -->
+
+<section id="just-for-fun">
+
+  <div class="jf-container">
+
+    <p class="eyebrow">
+      05 / Just for fun ♡
+    </p>
+
+    <h2 class="jf-title">
+      Wait, one more <i>thing.</i>
+    </h2>
+
+    <p class="jf-subtitle">
+      you thought we were done? ♡
+    </p>
+
+
+    <!-- NOTIFICATION -->
+
+    <div class="jf-notification">
+
+      <small>♡ someone special · now</small>
+
+      <h3>
+        🔔 birthday boy detected. 🎂
+      </h3>
+
+      <p>
+        You have another surprise waiting for you...
+      </p>
+
+    </div>
+
+
+    <!-- OPEN POPUP -->
+
+    <h2 style="font-family:'Playfair Display';font-size:30px;margin-bottom:12px;">
+
+      Wanna see what's inside?
+
+    </h2>
+
+    <p class="description">
+      (click, click, click!)
+    </p>
+
+    <button class="jf-open" onclick="openBirthdayPopup()">
+      OPEN IT ♡
+    </button>
+
+
+    <!-- MINI GAME -->
+
+    <div class="jf-game">
+
+      <div class="jf-game-header">
+
+        <span>🎮 play a little game?</span>
+
+        <span>
+          score: <b id="jf-score">0</b> ⭐
+        </span>
+
+      </div>
+
+      <div class="jf-game-body">
+
+        <p style="font-family:'Playfair Display';font-size:20px;">
+          Click the cat!
+        </p>
+
+        <button class="jf-cat" onclick="clickCat()">
+          🐈
+        </button>
+
+        <p class="jf-message" id="jf-message">
+          tap the cat to see what happens! ♡
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- SECRET MESSAGE -->
+
+    <div class="jf-secret">
+
+      <h3>♡ a little secret...</h3>
+
+      <p id="jf-secret-text">
+        There's something waiting for you here.
+      </p>
+
+      <button onclick="revealSecret()">
+        open my little secret
+      </button>
+
+    </div>
+
+
+    <footer>
+      MADE WITH LOVE — GIGI ♡
+    </footer>
+
+  </div>
+
+</section>
+
+
+
+<!-- POPUP WINDOW -->
+
+<div class="jf-popup" id="jf-popup">
+
+  <div class="jf-popup-content">
+
+    <p>♡ A SPECIAL DELIVERY ♡</p>
+
+    <h2>
+      Happy Birthday, Bagas!
+    </h2>
+
+    <p>
+
+      Congratulations! You've officially
+      unlocked another year of being legal hehe.
+
+      <br><br>
+
+      Your mission: enjoy your day,
+      eat something delicious,
+      and lemme spoil u.
+
+    </p>
+
+    <button onclick="closeBirthdayPopup()">
+      okay, got it ♡
+    </button>
+
+  </div>
+
+</div>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+
+// BIRTHDAY POPUP
+
+function openBirthdayPopup() {
+
+  document.getElementById("jf-popup")
+    .classList.add("show");
+
+}
+
+function closeBirthdayPopup() {
+
+  document.getElementById("jf-popup")
+    .classList.remove("show");
+
+}
+
+
+// CLOSE POPUP WHEN CLICKING OUTSIDE
+
+document.getElementById("jf-popup")
+  .addEventListener("click", function(event) {
+
+    if (event.target === this) {
+      closeBirthdayPopup();
+    }
+
+  });
+
+
+// MINI CAT GAME
+
+let jfScore = 0;
+
+const jfMessages = [
+
+  "hehe, you caught me!",
+  "one more time!",
+  "you're getting good at this.",
+  "the cat likes you!",
+  "birthday boy privileges unlocked.",
+  "okay, now you're just obsessed.",
+  "this cat says happy birthday!"
+
+];
+
+function clickCat() {
+
+  jfScore++;
+
+  document.getElementById("jf-score")
+    .textContent = jfScore;
+
+  const randomMessage =
+    jfMessages[
+      Math.floor(Math.random() * jfMessages.length)
+    ];
+
+  document.getElementById("jf-message")
+    .textContent = randomMessage;
+
+  const cat = document.querySelector(".jf-cat");
+
+  cat.textContent =
+    jfScore % 2 === 0 ? "🐱" : "😺";
+
+}
+
+
+// SECRET MESSAGE
+
+function revealSecret() {
+
+  document.getElementById("jf-secret-text")
+    .textContent =
+
+    "hope life has lots of good things planned for you. more fun, more sillyness of u, more random stories to tell me, and obviously more birthdays for me to annoy you on. happy birthday, sayang!";
+
+}
+
+
+</script>
+
 </body>
 </html>
+
 
