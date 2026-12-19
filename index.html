@@ -1,1 +1,377 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f3eee5">
+
+<title>Happy Birthday, Bagas</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f3eee5;
+  color: #39342e;
+  font-family: 'DM Sans', sans-serif;
+}
+
+section {
+  min-height: 100vh;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a18c75;
+  margin-bottom: 25px;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(48px, 9vw, 100px);
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: clamp(35px, 6vw, 58px);
+  margin-bottom: 25px;
+}
+
+h2 i, h1 i {
+  color: #a18c75;
+}
+
+.description {
+  max-width: 470px;
+  line-height: 1.9;
+  font-size: 13px;
+  color: #82776b;
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 14px 30px;
+  border: 1px solid #b6a58f;
+  color: #5b5045;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #b6a58f;
+  color: white;
+}
+
+/* HOME */
+
+#home {
+  background: #f3eee5;
+}
+
+/* NOTE */
+
+#note {
+  background: #eae1d5;
+}
+
+.note-box {
+  max-width: 580px;
+  line-height: 2.1;
+  font-size: 14px;
+  color: #6f6459;
+  text-align: left;
+}
+
+.note-box p {
+  margin-bottom: 20px;
+}
+
+/* PHOTO GALLERY */
+
+#gallery {
+  background: #f3eee5;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  width: 100%;
+  max-width: 750px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  display: block;
+  transition: .4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.02);
+}
+
+/* ABOUT YOU */
+
+#about {
+  background: #eae1d5;
+}
+
+.about-text {
+  max-width: 520px;
+  font-size: 14px;
+  line-height: 2.1;
+  color: #74695d;
+}
+
+/* ENDING */
+
+#ending {
+  background: #f3eee5;
+}
+
+footer {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #a18c75;
+  margin-top: 70px;
+}
+
+@media (max-width: 600px) {
+
+  section {
+    padding: 80px 7%;
+  }
+
+  .gallery {
+    gap: 10px;
+  }
+
+  .gallery img {
+    height: 210px;
+  }
+
+  .note-box {
+    font-size: 13px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+
+<section id="home">
+
+  <p class="eyebrow">
+    December 20 — A day for you
+  </p>
+
+  <h1>
+    Happy Birthday,<br>
+    <i>Bagas.</i>
+  </h1>
+
+  <p class="description">
+    A little something made with love,
+    and a whole lot of thoughts about you.
+  </p>
+
+  <a href="#note" class="btn">
+    Start here
+  </a>
+
+</section>
+
+
+<!-- NOTE -->
+
+<section id="note">
+
+  <p class="eyebrow">
+    01 / A little note
+  </p>
+
+  <h2>
+    First things <i>first.</i>
+  </h2>
+
+  <div class="note-box">
+
+    <p>
+      Happy birthday, sayang.
+    </p>
+
+    <p>
+      I hope this new chapter brings you
+      closer to everything you've been
+      working for. hope you get to
+      experience more things, surrounded
+      by all the good things, and find happiness
+      in even the smallest moments.
+    </p>
+
+    <p>
+      Thank you for being you, for all
+      the little things you do, and for
+      making ordinary days feel a little
+      more special.
+    </p>
+
+    <p>
+      I'm always rooting for you.
+    </p>
+
+  </div>
+
+  <a href="#gallery" class="btn">
+    Keep going
+  </a>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+  <p class="eyebrow">
+    02 / Our camera's POV
+  </p>
+
+  <h2>
+    A few of <i>us.</i>
+  </h2>
+
+  <p class="description">
+    Four little frames, countless things
+    behind them.
+  </p>
+
+  <div class="gallery">
+
+    <img src="images/foto1.jpg" alt="Our photo 1">
+
+    <img src="images/foto2.jpg" alt="Our photo 2">
+
+    <img src="images/foto3.jpg" alt="Our photo 3">
+
+    <img src="images/foto4.jpg" alt="Our photo 4">
+
+  </div>
+
+  <a href="#about" class="btn">
+    Next page
+  </a>
+
+</section>
+
+
+<!-- ABOUT YOU -->
+
+<section id="about">
+
+  <p class="eyebrow">
+    03 / A little appreciation
+  </p>
+
+  <h2>
+    About <i>you.</i>
+  </h2>
+
+  <p class="about-text">
+    Theres something about the way you
+    notice little things, the way you
+    care, and the way you keep going
+    even when things arent always easy.
+
+    <br><br>
+
+    I hope you never forget how much
+    potential you have. Keep growing,
+    keep learning, and keep becoming
+    someone you're proud of.
+
+    <br><br>
+
+    And please, don't ever lose the
+    little things that make you,
+    you.
+  </p>
+
+  <a href="#ending" class="btn">
+    One last thing
+  </a>
+
+</section>
+
+
+<!-- ENDING -->
+
+<section id="ending">
+
+  <p class="eyebrow">
+    04 / Just for you
+  </p>
+
+  <h2>
+    Here's to <i>you.</i>
+  </h2>
+
+  <p class="description">
+    To more birthdays, more laughter,
+    more silly moments, and more
+    memories waiting to happen.
+
+    <br><br>
+
+    I'm glad I get to know you,
+    Bagas. Happy birthday once again.
+  </p>
+
+  <footer>
+    MADE WITH LOVE — GIGI
+  </footer>
+
+</section>
+
+</body>
+</html>
+
